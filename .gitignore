@@ -1,0 +1,38 @@
+# Python virtual environment
+venv/
+env/
+.venv/
+
+# Pretrained models (too large for GitHub)
+pretrained_models/
+*.pt
+*.onnx
+*.safetensors
+
+# Generated audio outputs
+output_*.wav
+*.wav
+
+# IDE / OS files
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# Python egg/dist
+*.egg-info/
+dist/
+build/
+
+# Large model weight files
+*.zip
